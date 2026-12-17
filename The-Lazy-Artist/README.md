@@ -1,0 +1,1 @@
+Repository to store and document the progress of doing the task 1 of the precog tasks, The lazy artist.
